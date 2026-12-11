@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <div class="container">
+        <header>
+            <h1>Student Registration Form Usin DOM</h1>
+            <p class="subtitle">Must enter all details to submit form!</p>
+        </header>
+
+        <main>
+        <form action="" id="studentForm">
+            <div class="form-group">
+                <label for="">First Name:</label>
+                <input type="text" id="firstName" placeholder="Enter your First Name" required>
+            </div>
+            <div class="form-group">
+                <label for="">Last Name:</label>
+                <input type="text" id="lastname" placeholder="Enter your Last Name" required>
+            </div>
+            <div class="form-group">
+                <label for="">Email:</label>
+                <input type="email" id="email" placeholder="Enter your Email" required>
+            </div>
+            <div class="form-group">
+                <label for="">Address:</label>
+                <textarea name="Address" id="address" placeholder="Address" required></textarea>
+            </div>
+            <div class="form-group">
+                <label for="">Pincode:</label>
+                <input type="text" id="pincode" placeholder="Pincode" pattern="[0-9]{6}" maxlength="6" required>
+            </div>
+            <div class="form-group">
+                <label for="">Gender:</label>
+            <div class="gender-option">
+                <label for="male"><input type="radio" name="Gender" value="male" required>Male</label>
+                <label for="female"><input type="radio" name="Gender" value="female" >Female</label>
+                <label for="other"><input type="radio" name="Gender" value="other" >Other</label>
+            </div>       
+            </div>
+            <div class="form-group">
+                <label for="">State:</label>
+                <input type="text" id="state" placeholder="State" required>
+            </div>
+            <div class="form-group">
+                <label for="">Country:</label>
+                <input type="text" id="country" placeholder="Country" required>
+            </div>
+            
+            <button type="submit">Submit</button>
+         
+        </form>
+        </main>
+
+        <header>
+        <h2>Submit the form to view data's in Table and scroll down!</h2>
+        </header>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Email</th>
+                        <th>Address</th>
+                        <th>Pincode</th>
+                        <th>Gender</th>
+                        <th>State</th>
+                        <th>Country</th>
+                    </tr>
+                </thead>
+                <tbody class="studentTableBody"></tbody>
+            </table>
+        </div>
+     </div>
+    <script src="./script.js"></script>
+</body>
+</html>
